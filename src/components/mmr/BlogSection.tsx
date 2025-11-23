@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { BlogPost } from '../../types/blog';
-import { blogPosts } from '../../data/blogposts';
+import { BlogPost } from '@/types/blog';
+import { blogPosts } from '@/data/blogPosts';
 
 export default function BlogSection() {
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
